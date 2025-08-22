@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FERO CASUAL</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <style>
+        /* Make navbar float over carousel */
+        .navbar {
+            position: sticky;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 10;
+            background: rgba(209, 221, 157, 0.95);
+            /* white with slight transparency */
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Carousel height */
+        .carousel-item img {
+            height: 100vh;
+            /* full screen height */
+            object-fit: cover;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">
+                <img src="./icons8-scissors-48.png" alt="">
+                <STRong>FERO CASUAL</STRong>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#"><STRong>🏠Home</STRong></a></li>
+                    <li class="nav-item"><a class="nav-link" href="#"><STRong>📅Book now!</STRong></a></li>
+                    <li class="nav-item"><a class="nav-link" href="#"><STRong>🈂️Service</STRong></a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimony"><STRong>😍Testimony</STRong></a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle " href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            <strong class="safe">🫙Contact us</strong>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <a href="" target="_blank" title="LinkedIn">
+                                <i class="fab fa-linkedin fa-2x"> <strong> <img src="./icons8-linkedin-48.png" alt="">
+                                        LINKEDIN</strong> </i>
+                            </a>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <a href="https://wa.me/2348168978047?text=I+visited+your+website+now,+I+want+to+book+an+order"
+                                target="_blank" class="text-decoration-none text-dark" title="Visit my GitHub">
+                                <i class="fab fa-github fa-2x safe"><strong> <img src="./icons8-whatsapp (1).gif"
+                                            alt="">
+                                        WHATSAPP</strong></i>
+                            </a>
+                        </ul>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Carousel -->
+    <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="./caro pics/IMG-20250821-WA0054.jpg" class="d-block w-100" alt="Slide 1">
+            </div>
+            <div class="carousel-item">
+                <img src="./caro pics/IMG-20250821-WA0063.jpg" class="d-block w-100" alt="Slide 2">
+            </div>
+            <div class="carousel-item">
+                <img src="./caro pics/IMG-20250821-WA0047.jpg" class="d-block w-100" alt="Slide 3">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+    <div>
+        <h3 class="text-center mt-3">WHAT WE DO!</h3>
+    </div>
+    <section class="container my-5">
+        <div class="row g-4">
+            <!-- Native -->
+            <div class="col-md-4">
+                <div class="category-card">
+                    <img src="./caro pics/IMG-20250821-WA0057.jpg" alt="Men's Suits" class="img-fluid">
+                    <div class="overlay justify-content-center text-center">
+                        <h3>Native<br><strong>Cloth</strong></h3>
+                        <a href="https://wa.me/2348168978047?text=I+visited+your+website+now,+I+want+to+book+an+order"
+                            target="_blank" class="text-decoration-none text-dark" title="Visit my GitHub">
+                            <i class="fab fa-github fa-2x safe"><strong> <img src="./icons8-whatsapp (1).gif" alt="">
+                                    SHOP NOW</strong></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ladies Dresses -->
+            <div class="col-md-4">
+                <div class="category-card">
+                    <img src="./caro pics/IMG-20250821-WA0058.jpg" alt="Ladies Dresses" class="img-fluid">
+                    <div class="overlay justify-content-center text-center">
+                        <h3>Native<br><strong>Cloth</strong></h3>
+                        <a href="https://wa.me/2348168978047?text=I+visited+your+website+now,+I+want+to+book+an+order"
+                            target="_blank" class="text-decoration-none text-dark" title="Visit my GitHub">
+                            <i class="fab fa-github fa-2x safe"><strong> <img src="./icons8-whatsapp (1).gif" alt="">
+                                    SHOP NOW</strong></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Men's Shirts -->
+            <div class="col-md-4">
+                <div class="category-card">
+                    <img src="./caro pics/IMG-20250821-WA0056.jpg" alt="Men's Shirts" class="img-fluid">
+                    <div class="overlay justify-content-center text-center">
+                        <h3>Native<br><strong>Cloth</strong></h3>
+                        <a href="https://wa.me/2348168978047?text=I+visited+your+website+now,+I+want+to+book+an+order"
+                            target="_blank" class="text-decoration-none text-dark" title="Visit my GitHub">
+                            <i class="fab fa-github fa-2x safe"><strong> <img src="./icons8-whatsapp (1).gif" alt="">
+                                    SHOP NOW</strong></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="text-center">
+        <h3>OUR NEW BLOG</h3>
+    </div>
+    <section class="container my-5">
+        <div class="row g-4">
+            <!-- Native -->
+            <div class="col-md-4">
+                <div class="category-card">
+                    <img src="./caro pics/IMG-20250821-WA0065.jpg" alt="Men's Suits" class="img-fluid">
+                    <div class="overlay  justify-content-center text-center">
+                        <h3>New <br><strong>Blog</strong></h3>
+                        <a href="https://wa.me/2348168978047?text=I+visited+your+website+now,+I+want+to+book+an+order"
+                            target="_blank" class="text-decoration-none text-dark" title="Visit my GitHub">
+                            <i class="fab fa-github fa-2x safe"><strong> <img src="./icons8-whatsapp (1).gif" alt="">
+                                    SHOP NOW</strong></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ladies Dresses -->
+            <div class="col-md-4">
+                <div class="category-card">
+                    <img src="./caro pics/IMG-20250821-WA0066.jpg" alt="Ladies Dresses" class="img-fluid">
+                    <div class="overlay justify-content-center text-center">
+                        <h3>New <br><strong>Blog</strong></h3>
+                        <a href="https://wa.me/2348168978047?text=I+visited+your+website+now,+I+want+to+book+an+order"
+                            target="_blank" class="text-decoration-none text-dark" title="Visit my GitHub">
+                            <i class="fab fa-github fa-2x safe"><strong> <img src="./icons8-whatsapp (1).gif" alt="">
+                                    SHOP NOW</strong></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Men's Shirts -->
+            <div class="col-md-4">
+                <div class="category-card">
+                    <img src="./caro pics/IMG-20250821-WA0067.jpg" alt="Men's Shirts" class="img-fluid">
+                    <div class="overlay justify-content-center text-center">
+                        <h3>New <br><strong>Blog</strong></h3>
+                        <a href="https://wa.me/2348168978047?text=I+visited+your+website+now,+I+want+to+book+an+order"
+                            target="_blank" class="text-decoration-none text-dark" title="Visit my GitHub">
+                            <i class="fab fa-github fa-2x safe"><strong> <img src="./icons8-whatsapp (1).gif" alt="">
+                                    SHOP NOW</strong></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="container my-5" id="testimony">
+        <h2 class="text-center mb-4">What Our Customers Say</h2>
+        <div class="row g-4">
+
+            <!-- Testimonial 1 -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-lg border-0">
+                    <div class="card-body text-center">
+                        <p class="card-text">"Great quality clothes! I sew some cloth from you, and you delivery a suit
+                            and it fits perfectly the best. Highly
+                            recommend!"</p>
+                        <h5 class="card-title mt-3">- Mr Ayomide</h5>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonial 2 -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-lg border-0">
+                    <div class="card-body text-center">
+                        <p class="card-text">"Amazing service! The dress I sew came on time and looked even better in
+                            real life."</p>
+                        <h5 class="card-title mt-3">- Sarah Williams</h5>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonial 3 -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-lg border-0">
+                    <div class="card-body text-center">
+                        <p class="card-text">"Fantastic shirts collection! I’ll definitely shop again."</p>
+                        <h5 class="card-title mt-3">- Michael Brown</h5>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ====== FOOTER SECTION ====== -->
+    <footer style="background-color:#2b0d0d; color:white; padding:40px 20px; text-align:center;">
+
+        <!-- Brand / Logo -->
+        <h2 style="color:#FFD700; margin-bottom:10px;"> <img src="./icons8-scissors-48.png" alt=""> FERO CASUAL STYLE
+        </h2>
+        <p style="font-size:14px; margin-bottom:20px;">Tailoring • Style • Elegance</p>
+
+        <!-- Quick Links -->
+        <div style="margin-bottom:20px;">
+            <a href="#home" style="color:white; margin:0 10px; text-decoration:none;">Home</a>
+            <a href="#services" style="color:white; margin:0 10px; text-decoration:none;">Services</a>
+            <a href="#testimony" style="color:white; margin:0 10px; text-decoration:none;">Testimony</a>
+            <a href="#contact" style="color:white; margin:0 10px; text-decoration:none;">Contact</a>
+        </div>
+
+        <!-- Contact Info -->
+        <p style="margin:5px 0;">📍 Ogbomosho Along road safety area Oyo state, Nigeria</p>
+        <p style="margin:5px 0;">📞 <a
+                href="https://wa.me/2348168978047?text=Hello%20FERO CASUAL%20Fashion!%20I%20visited%20your%20website%20and%20want%20to%20book%20an%20order."
+                target="_blank" style="color:#FFD700; text-decoration:none;">+234 816 897 8047</a></p>
+        <p style="margin:5px 0;">📧 ferocasualstyle@email.com</p>
+
+        <!-- Social Media Icons -->
+        <div style="margin-top:20px;">
+            <a href="https://instagram.com" target="_blank" style="margin:0 10px; color:white; font-size:20px;"><img
+                    src="./icons8-instagram.gif" alt=""></a>
+            <a href="https://facebook.com" target="_blank" style="margin:0 10px; color:white; font-size:20px;"> <img
+                    src="./icons8-facebook-logo-94.png" alt=""></a>
+            <a href="https://wa.me/2348168978047?text=Hello%20Safenet%20Fashion!" target="_blank"
+                style="margin:0 10px; color:white; font-size:20px;"> <img src="./icons8-whatsapp (1).gif" alt=""></a>
+        </div>
+
+        <!-- Copyright -->
+        <p style="margin-top:20px; font-size:12px; color:#aaa;">
+            © 2025 FERO CASUAL STYLE. All Rights Reserved.
+        </p>
+    </footer>
+
+
+</body>
+
+</html>

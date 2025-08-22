@@ -1,0 +1,54 @@
+/* .navbar {
+  background: linear-gradient(to right, #800020, #FFD700, #FFFFFF);
+  padding: 15px 30px;
+}
+.navbar-brand {
+  font-size: 1.5rem;
+  color: #fff;
+}
+.blur-section {
+  position: relative;
+  min-height: 60vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  text-align: center;
+  overflow: hidden;
+}
+
+/* blurred background image */
+/* .blur-section::before {
+  content: "";
+  position: absolute;
+  inset: -20px; /* extend to avoid blur edges */
+  /* background: url("./Image_fx.jpg") no-repeat center/cover;
+  filter: blur(1px);
+  transform: scale(1.05); /* fixes edge lines */
+  /* z-index: -2;
+} */ */ */
+
+/* dark overlay for text readability */
+/* .blur-section::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.45); 
+  z-index: -1;
+} */ */
+/*  
+.navbar {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 10;
+            background: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .carousel-item img {
+            height: 100vh;
+            object-fit: cover;
+        } */
